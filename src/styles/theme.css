@@ -1,0 +1,30 @@
+
+@theme {
+  /* Brand colors */
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --color-yellow: #ffd166;
+  --color-pink: #ff85a1;
+  --color-mint: #a7f3d0;
+
+  /* Neutral colors */
+  --color-background: #fff9f0;
+  --color-surface: #ffffff;
+  --color-dark: #20202a;
+  --color-muted: #66616e;
+
+  /* Soft colors */
+  --color-soft-purple: #f0e7ff;
+  --color-soft-yellow: #fff1c9;
+  --color-soft-pink: #ffe3ec;
+  --color-soft-mint: #ddf8ea;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+
+  /* Neo-Brutalism shadows */
+  --shadow-brutal-sm: 2px 2px 0 #20202a;
+  --shadow-brutal-md: 4px 4px 0 #20202a;
+  --shadow-brutal-lg: 6px 6px 0 #20202a;
+}
